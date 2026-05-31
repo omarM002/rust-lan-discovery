@@ -16,17 +16,6 @@ fn is_noise_ip(ip: &str) -> bool {
         || ip == "255.255.255.255"
 }
 
-fn normalize_mac(mac: &str) -> String {
-    mac.to_uppercase()
-}
-
-fn get_oui(mac: &str) -> String {
-    mac.split('-')
-        .take(3)
-        .collect::<Vec<&str>>()
-        .join(":")
-        .to_uppercase()
-}
 
 // Simple offline MAC vendor database (expand this!)
 fn load_oui_map() -> HashMap<String, &'static str> {
