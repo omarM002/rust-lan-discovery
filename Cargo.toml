@@ -1,0 +1,10 @@
+[package]
+name = "listed_wifi_devices"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dns-lookup = "3.0.1"
+macaddr = "1"
+reqwest = { version = "0.12", features = ["blocking"] }
+serde_json = "1"
